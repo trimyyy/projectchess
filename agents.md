@@ -1,51 +1,43 @@
 Agent Instructions
 Project Overview
 
-This project is a console-based Sudoku application written in Java.
+Develop a console-based Sudoku application in Java. The application should allow users to play Sudoku puzzles of different difficulty levels.
 
-All development must follow the assignment requirements and use structured programming principles.
-
-Programming Language
-Use Java.
-Keep the application console-based.
-Use standard Java functionality only.
-Programming Restrictions
-
-The following restrictions must be respected:
-
-No inheritance.
-No abstract classes.
-No interfaces.
-No Java Collections Framework (e.g. ArrayList, HashMap, HashSet).
-No unnecessary abstractions.
-No advanced or higher-level Java features.
-Use records or simple classes when structured data is required.
-Use arrays for storing multiple values.
-Programming Style
-Use meaningful variable and method names.
-Keep methods reasonably small and focused.
-Avoid unnecessary code duplication.
-Use clear conditional statements and loops.
-Add comments where they improve readability.
-Keep the code simple and understandable.
-Follow consistent Java naming conventions.
-Project Structure
-Keep Java source files in the src directory.
-Keep the main entry point in Main.java.
-Separate functionality into simple classes where appropriate.
-Keep documentation files in the project root directory.
+Programming Requirements
+Use structured programming in Java.
+Use simple classes or records when necessary.
+Use arrays to store the Sudoku board and other data.
+Use methods to organize the program.
+Keep the code simple, readable and understandable.
+Do not use abstractions, inheritance, interfaces or Java Collections.
+Avoid unnecessary advanced Java features.
 Sudoku Rules
 
 The application must follow the standard Sudoku rules:
+The board consists of 9 rows and 9 columns.
+Each row must contain the numbers 1 to 9 without repetition.
+Each column must contain the numbers 1 to 9 without repetition.
+Each 3×3 section must contain the numbers 1 to 9 without repetition.
+Empty cells are represented by 0.
+Players cannot modify the numbers originally provided by the puzzle.
+A puzzle is completed when all cells are filled and all Sudoku rules are satisfied.
 
-Each row must contain the numbers 1–9 without repetition.
-Each column must contain the numbers 1–9 without repetition.
-Each 3×3 section must contain the numbers 1–9 without repetition.
-Original puzzle numbers must not be modifiable.
-A completed puzzle must satisfy all Sudoku rules.
+Game Instructions
+Display a main menu when the application starts.
+Allow players to start a new game.
+Allow players to select a difficulty level.
+Display the Sudoku board in the console.
+Let players enter a row, column and number.
+Allow players to remove their own entries.
+Check whether entered numbers follow the Sudoku rules.
+Inform players when an invalid move is made.
+Allow players to restart or exit the game.
+Display a message when the puzzle is successfully completed.
+
 Development Guidelines
-Implement features incrementally.
-Test each feature before moving on.
-Make sure the application handles invalid user input.
-Do not implement unnecessary functionality outside the project scope.
-Prioritize correctness, readability and simplicity.
+Implement features one at a time.
+Test each feature before continuing.
+Handle invalid user input.
+Do not modify the original puzzle numbers.
+Avoid unnecessary complexity.
+Keep the application console-based.

@@ -1,14 +1,14 @@
 Sudoku Console – Features
 
-The following features are planned for the Sudoku Console application.
+The following features are planned for the application:
 
 Main Menu – Display the available options when starting the application.
 New Game – Start a new Sudoku puzzle.
-Difficulty Selection – Allow the player to choose between easy, medium and hard puzzles.
+Difficulty Selection – Choose between easy, medium and hard difficulty levels.
 Sudoku Board Display – Display the current 9×9 Sudoku board in the console.
 Number Input – Allow the player to enter a number into a selected cell.
 Number Removal – Allow the player to remove numbers they have entered.
-Input Validation – Ensure that entered numbers are between 1 and 9 and that the selected coordinates are valid.
+Input Validation – Ensure that entered numbers are between 1 and 9 and that selected coordinates are valid.
 Fixed Cells – Prevent players from modifying numbers that were originally provided by the puzzle.
 Rule Validation – Check whether a number violates the Sudoku rules for its row, column or 3×3 section.
 Conflict Detection – Inform the player when an entered number creates a conflict.
@@ -17,8 +17,8 @@ Solution Display – Allow the player to display the solution to the current puz
 Restart Game – Allow the player to restart the current puzzle.
 Move Counter – Track the number of moves made during a game.
 Exit Application – Allow the player to safely exit the application.
-Future Improvements
+Possible Future Improvements
 Generate random Sudoku puzzles.
-Add a Sudoku solving algorithm.
+Implement an automatic Sudoku solver.
 Track completion times.
 Add more predefined puzzles.
