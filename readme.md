@@ -14,8 +14,7 @@ Each 3×3 section must contain the numbers 1–9 without repetition.
 The application will provide different difficulty levels and a simple text-based interface.
 
 Author
-
-Name: Kushtrim Muriqi (with the help of ChatGPT for md files)
+Kushtrim Muriqi (with help of ChatGPT and Gemini)
 
 Technologies
 Java
